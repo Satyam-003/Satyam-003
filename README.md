@@ -62,10 +62,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 social visual" />
 </p>
 
-</details>
-
-<p align="center"><sub>Crab_Sensei · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=satyam-003">GitSkins</a></sub></p>
-
 <h3 align="left">Connect with me:</h3>
 <div data-importer="socials" align="center">
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
