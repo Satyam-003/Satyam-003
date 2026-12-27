@@ -1,16 +1,70 @@
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=satyam-003"><img src="https://www.gitskins.com/api/section/hero?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 hero visual" /></a>
+</p>
 
-<h1 align="center">Hi 👋, I'm SATYAM KONAR</h1>
-<h3 align="center">A passionate DATA SCIENTIST and AI/ML Engineer.I am currently learning how real -world AI are made and How to solve Buisness related problem using AI.I am pursuing I am currently pursuing my BTech in Information Technology from Calcutta University (2025 to 2029) and also I am doing a BS degree in Data Science and Application from IIT Madras.</h3>
+<p align="center"><b>Crab_Sensei</b> · Product-minded developer<br/><sub>I put small endeavour to accomplish my goal .</sub></p>
 
+<p align="center"><a href="https://github.com/satyam-003">GitHub</a> · <a href="https://x.com/itz_Konar_kun07">X</a></p>
 
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-- 🌱 I’m currently learning **VueJS, How to deploy ML models using FastAPI**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 projects visual" />
+</p>
 
-- 💬 Ask me about **Python, Flask, PostgreSQL**
+- [DSA-with-Python](https://github.com/Satyam-003/DSA-with-Python) · ★ 0 — In this Repo there will be code regarding my Entire DSA journey
+- [JavaScript](https://github.com/Satyam-003/JavaScript) · ★ 0 — A beginner to advance guide to learn and master Js.
+- [Learn-Data-Science](https://github.com/Satyam-003/Learn-Data-Science) · ★ 0
+- [Satyam-003](https://github.com/Satyam-003/Satyam-003) · ★ 0
+- [git-satyamfirsttime](https://github.com/Satyam-003/git-satyamfirsttime) · ★ 0 — a test repo 
 
-- 📫 How to reach me **konarsatyam01@gmail.com**
+</details>
 
-- ⚡ Fun fact **I think I am funny but also I think I am a nerd who watches anime, listens to music, and loves traveling the world but doesn't have money for it.**
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>5</b> public repositories, <b>0</b> stars, <b>20</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=satyam-003&theme=neon" alt="satyam-003 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Crab_Sensei · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=satyam-003">GitSkins</a></sub></p>
 
 <h3 align="left">Connect with me:</h3>
 <div data-importer="socials" align="center">
