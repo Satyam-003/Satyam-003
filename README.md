@@ -1,8 +1,5 @@
 ![Satyam Konar](./satyam-konar.svg)
 
-<p align="center"><b>Crab_Sensei</b> · Product-minded developer<br/><sub>I put small endeavour to accomplish my goal .</sub></p>
-
-<p align="center"><a href="https://github.com/satyam-003">GitHub</a> · <a href="https://x.com/itz_Konar_kun07">X</a></p>
 
 <p align="center">
   <img src="./heatmap.svg" alt="My contribution heatmap" width="100%" />
