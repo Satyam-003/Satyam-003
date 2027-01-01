@@ -5,18 +5,18 @@
   <img src="./heatmap.svg" alt="My contribution heatmap" width="100%" />
 </p> 
 
-<summary><b>📌 Top projects</b></summary>
+<summary><b>📌You can learn too</b></summary>
 <br/>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 projects visual" />
 </p>
 
-- [DSA-with-Python](https://github.com/Satyam-003/DSA-with-Python) · ★ 0 — In this Repo there will be code regarding my Entire DSA journey
-- [JavaScript](https://github.com/Satyam-003/JavaScript) · ★ 0 — A beginner to advance guide to learn and master Js.
-- [Learn-Data-Science](https://github.com/Satyam-003/Learn-Data-Science) · ★ 0
-- [Satyam-003](https://github.com/Satyam-003/Satyam-003) · ★ 0
-- [git-satyamfirsttime](https://github.com/Satyam-003/git-satyamfirsttime) · ★ 0 — a test repo 
+- [DSA-with-Python](https://github.com/Satyam-003/DSA-with-Python) ·
+- [JavaScript](https://github.com/Satyam-003/JavaScript) ·
+- [Learn-Data-Science](https://github.com/Satyam-003/Learn-Data-Science) ·
+- [Satyam-003](https://github.com/Satyam-003/Satyam-003) ·
+- [git-satyamfirsttime](https://github.com/Satyam-003/git-satyamfirsttime) ·
 
 
 
@@ -69,7 +69,7 @@
 </div>
 
 ###
-
+<h3 align="left">Tech Stack:</h3>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
