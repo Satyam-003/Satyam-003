@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/satyam-003">GitHub</a> · <a href="https://x.com/itz_Konar_kun07">X</a></p>
 
-<details open>
+<details>
 <summary><b>📌 Top projects</b></summary>
 <br/>
 
