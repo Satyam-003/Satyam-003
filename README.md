@@ -6,7 +6,10 @@
 
 <p align="center"><a href="https://github.com/satyam-003">GitHub</a> · <a href="https://x.com/itz_Konar_kun07">X</a></p>
 
-<details>
+<p align="center">
+  <img src="./heatmap.svg" alt="My contribution heatmap" width="100%" />
+</p> 
+
 <summary><b>📌 Top projects</b></summary>
 <br/>
 
@@ -20,9 +23,9 @@
 - [Satyam-003](https://github.com/Satyam-003/Satyam-003) · ★ 0
 - [git-satyamfirsttime](https://github.com/Satyam-003/git-satyamfirsttime) · ★ 0 — a test repo 
 
-</details>
 
-<details>
+
+
 <summary><b>🧰 Stack</b></summary>
 <br/>
 
@@ -30,9 +33,8 @@
   <img src="https://www.gitskins.com/api/section/stack?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 stack visual" />
 </p>
 
-</details>
 
-<details>
+
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
@@ -42,9 +44,7 @@
   <img src="https://www.gitskins.com/api/section/stats?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 stats visual" />
 </p>
 
-</details>
 
-<details>
 <summary><b>🟩 Activity</b></summary>
 <br/>
 
@@ -52,9 +52,9 @@
   <img src="https://www.gitskins.com/api/section/heatmap?username=satyam-003&theme=neon" alt="satyam-003 contribution activity" />
 </p>
 
-</details>
 
-<details>
+
+
 <summary><b>👋 Say hello</b></summary>
 <br/>
 
