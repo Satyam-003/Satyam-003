@@ -9,18 +9,13 @@
   <img src="./stats.svg" alt="My GitHub stats" width="100%" />
 </p>
 
-<summary><b>📌You can learn too</b></summary>
-<br/>
+<p><img src="./learning.svg" alt="What I am Learning" width="100%" /></p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 projects visual" />
+  <a href="https://github.com/Satyam-003/DSA-with-Python"><img src="./dsa.svg" alt="DSA Cookbook" width="32%" /></a>
+  <a href="https://github.com/Satyam-003/JavaScript"><img src="./javascript.svg" alt="JavaScript" width="32%" /></a>
+  <a href="https://github.com/Satyam-003/Learn-Data-Science"><img src="./datascience.svg" alt="Data Science" width="32%" /></a>
 </p>
-
-- [DSA-with-Python](https://github.com/Satyam-003/DSA-with-Python) ·
-- [JavaScript](https://github.com/Satyam-003/JavaScript) ·
-- [Learn-Data-Science](https://github.com/Satyam-003/Learn-Data-Science) ·
-- [Satyam-003](https://github.com/Satyam-003/Satyam-003) ·
-- [git-satyamfirsttime](https://github.com/Satyam-003/git-satyamfirsttime) ·
 
 
 <p align="center">
