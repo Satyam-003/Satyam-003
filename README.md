@@ -57,18 +57,16 @@
   <img src="https://www.gitskins.com/api/section/social?username=satyam-003&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244341008%3Fu%3D441a60865c38c463d56f75610606bace9ab98398%26v%3D4" alt="satyam-003 social visual" />
 </p>
 
-<h3 align="left">Connect with me:</h3>
-<div data-importer="socials" align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/spotify/default.svg" width="52" height="40" alt="spotify logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="52" height="40" alt="hackerrank logo"  />
-</div>
-
-###
+<p align="center">
+  <img src="./title.svg" width="100%" alt="Connect with me">
+</p>
+<p align="center">
+  <a href="https://open.spotify.com/user/31j7lsfwbxfxmz3x46xmf64ppdwu?si=99def43fbf28407a"><img src="./spotify.svg" width="19%" alt="Spotify"></a>
+  <a href="https://www.linkedin.com/in/satyamkonar"><img src="./linkedin.svg" width="19%" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/midnighteclipse_007?hvrq=dm9pZHlucnI1OXBk"><img src="./instagram.svg" width="19%" alt="Instagram"></a>
+  <a href="https://x.com/itz_Konar_kun07"><img src="./x.svg" width="19%" alt="X"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=konarsatyam01@gmail.com"><img src="./gmail.svg" width="19%" alt="Gmail"></a>
+</p>
 <h3 align="left">Tech Stack:</h3>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
