@@ -5,6 +5,10 @@
   <img src="./heatmap.svg" alt="My contribution heatmap" width="100%" />
 </p> 
 
+<p align="center">
+  <img src="./stats.svg" alt="My GitHub stats" width="100%" />
+</p>
+
 <summary><b>📌You can learn too</b></summary>
 <br/>
 
